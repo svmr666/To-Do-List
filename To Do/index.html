@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body id="body">
+    <div class="header">
+      <button class="mode-btn" onclick="lightMode()">
+        <img src="day-mode.png" alt="light mode" class="mode-img" />
+      </button>
+      <!-- <button class="mode-btn" onclick="lightMode()">
+        <img src="night-mode.png" alt="dark mode" class="mode-img" />
+      </button> -->
+    </div>
+    <div id="Container">Just Do It.</div>
+    <div class="task-input-container">
+      <input type="text" id="textInput" placeholder="Add a task." />
+      <button id="addBtn" onclick="addTask()">I Got This!</button>
+    </div>
+
+    <ul id="taskList"></ul>
+    <script src="script.js"></script>
+  </body>
+</html>
